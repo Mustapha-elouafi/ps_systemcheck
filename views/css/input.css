@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the system check module */
+@layer components {
+  .status-badge {
+    @apply px-3 py-1 rounded-md text-sm font-medium border;
+  }
+  
+  .tab-button {
+    @apply px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-800 border-b-2 border-transparent hover:border-ps-blue transition-colors;
+  }
+  
+  .tab-button-active {
+    @apply text-ps-blue border-ps-blue;
+  }
+}

@@ -1,0 +1,19 @@
+services:
+  _defaults:
+    public: true
+    autowire: false
+
+  # System Info Service
+  aikini.ps_systemcheck.system_info:
+    class: Aikini\PsSystemCheck\Service\SystemInfoService
+    arguments:
+      - '@aikini.ps_systemcheck.requirements_provider'
+
+  # Requirements Provider
+  aikini.ps_systemcheck.requirements_provider:
+    class: Aikini\PsSystemCheck\Provider\RequirementsProvider
+    arguments:
+      - '%ps_systemcheck.config_path%'
+
+parameters:
+  ps_systemcheck.config_path: '%kernel.project_dir%/modules/ps_systemcheck/config/requirements.php'

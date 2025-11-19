@@ -1,0 +1,12 @@
+{
+  "name": "ps_systemcheck",
+  "version": "1.0.0",
+  "description": "PrestaShop System Check Module",
+  "scripts": {
+    "build": "tailwindcss -i ./views/css/input.css -o ./views/css/ps_systemcheck.css --minify",
+    "watch": "tailwindcss -i ./views/css/input.css -o ./views/css/ps_systemcheck.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

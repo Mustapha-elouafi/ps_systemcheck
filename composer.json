@@ -1,0 +1,28 @@
+{
+    "name": "prestashop/ps-systemcheck",
+    "description": "PrestaShop System Requirements Checker with Tailwind CSS",
+    "type": "prestashop-module",
+    "license": "AFL-3.0",
+    "authors": [
+        {
+            "name": "PrestaShop",
+            "email": "contact@prestashop.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.1.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "PrestaShop\\Module\\PsSystemCheck\\": "src/"
+        },
+        "classmap": [
+            "ps_systemcheck.php"
+        ]
+    },
+    "config": {
+        "preferred-install": "dist",
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
